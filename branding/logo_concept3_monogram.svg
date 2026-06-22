@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a0a0f;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#141428;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="teal3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00f5d4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#00c9b6;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="accent3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#7c3aed;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#5b21b6;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- Background rounded square -->
+  <rect x="10" y="10" width="492" height="492" rx="80" ry="80" fill="url(#bg3)" stroke="url(#teal3)" stroke-width="3"/>
+  <!-- Monogram "FH" - F -->
+  <text x="200" y="300" font-family="Arial, Helvetica, sans-serif" font-size="180" font-weight="900" text-anchor="middle" fill="url(#teal3)">F</text>
+  <!-- Monogram "FH" - H -->
+  <text x="320" y="300" font-family="Arial, Helvetica, sans-serif" font-size="180" font-weight="900" text-anchor="middle" fill="url(#accent3)">H</text>
+  <!-- Small decorative line -->
+  <line x1="180" y1="370" x2="340" y2="370" stroke="url(#teal3)" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+  <!-- Small dot -->
+  <circle cx="340" cy="370" r="4" fill="#00f5d4" opacity="0.8"/>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="bgT3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a0a15;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0d2818;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="greenT3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00f5d4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#00b894;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bgT3)"/>
+  
+  <!-- Pie chart on the left -->
+  <!-- 50% slice - needs (blue) -->
+  <path d="M 320 360 L 320 160 A 200 200 0 0 1 536 178 L 320 360 Z" fill="#3b82f6" opacity="0.9"/>
+  <!-- 30% slice - wants (orange) -->
+  <path d="M 320 360 L 536 178 A 200 200 0 0 1 508 527 L 320 360 Z" fill="#f59e0b" opacity="0.9"/>
+  <!-- 20% slice - savings (green) -->
+  <path d="M 320 360 L 508 527 A 200 200 0 0 1 320 560 L 320 360 Z" fill="#00d4aa" opacity="0.9"/>
+  
+  <!-- Center circle -->
+  <circle cx="320" cy="360" r="60" fill="#0a0a15"/>
+  <text x="320" y="375" font-family="Arial, sans-serif" font-size="30" font-weight="bold" text-anchor="middle" fill="#ffffff">50/30/20</text>
+  
+  <!-- Legend -->
+  <circle cx="700" cy="240" r="12" fill="#3b82f6"/>
+  <text x="725" y="248" font-family="'Segoe UI', Arial, sans-serif" font-size="28" fill="#ffffff">Needs</text>
+  
+  <circle cx="700" cy="300" r="12" fill="#f59e0b"/>
+  <text x="725" y="308" font-family="'Segoe UI', Arial, sans-serif" font-size="28" fill="#ffffff">Wants</text>
+  
+  <circle cx="700" cy="360" r="12" fill="#00d4aa"/>
+  <text x="725" y="368" font-family="'Segoe UI', Arial, sans-serif" font-size="28" fill="#ffffff">Savings</text>
+
+  <!-- Headline -->
+  <text x="700" y="490" font-family="'Segoe UI', Arial, sans-serif" font-size="72" font-weight="900" fill="url(#greenT3)">
+    BUDGET
+  </text>
+  <text x="700" y="570" font-family="'Segoe UI', Arial, sans-serif" font-size="56" font-weight="700" fill="#ffffff">
+    MASTERY
+  </text>
+  
+  <!-- Bottom tag -->
+  <rect x="700" y="620" width="300" height="50" rx="25" fill="#00d4aa" opacity="0.15"/>
+  <text x="850" y="652" font-family="'Segoe UI', Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#00d4aa">
+    BEGINNER GUIDE
+  </text>
+</svg>

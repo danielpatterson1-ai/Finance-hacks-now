@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="bgT2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d0d1a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1a0a2e;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="purpleT2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#7c3aed;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#a78bfa;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="goldT2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f0c040;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#d4a020;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bgT2)"/>
+  <!-- Upward chart arrow on the left -->
+  <path d="M 150 600 L 250 500 L 350 520 L 450 380 L 550 400 L 600 280" fill="none" stroke="url(#purpleT2)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <polygon points="600,280 575,300 590,315" fill="url(#purpleT2)"/>
+  <!-- Grid lines -->
+  <line x1="100" y1="350" x2="650" y2="350" stroke="#ffffff" stroke-width="1" opacity="0.1"/>
+  <line x1="100" y1="450" x2="650" y2="450" stroke="#ffffff" stroke-width="1" opacity="0.1"/>
+  <line x1="100" y1="550" x2="650" y2="550" stroke="#ffffff" stroke-width="1" opacity="0.1"/>
+  <!-- Headline -->
+  <text x="750" y="320" font-family="'Segoe UI', Arial, sans-serif" font-size="76" font-weight="900" fill="#ffffff">
+    PASSIVE
+  </text>
+  <text x="750" y="410" font-family="'Segoe UI', Arial, sans-serif" font-size="76" font-weight="900" fill="url(#goldT2)">
+    INCOME
+  </text>
+  <text x="750" y="500" font-family="'Segoe UI', Arial, sans-serif" font-size="44" font-weight="400" fill="#94a3b8">
+    $500/MONTH
+  </text>
+  <!-- Bottom tag -->
+  <rect x="750" y="570" width="380" height="60" rx="30" fill="url(#purpleT2)" opacity="0.2"/>
+  <text x="940" y="608" font-family="'Segoe UI', Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#a78bfa">
+    AI TOOLS INSIDE
+  </text>
+</svg>
